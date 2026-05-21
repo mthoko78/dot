@@ -1,0 +1,5 @@
+/target/
+database-debug.log
+.database
+firebase-debug.log
+firebase.json.bak

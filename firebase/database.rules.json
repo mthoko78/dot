@@ -1,0 +1,29 @@
+{
+  "rules": {
+    ".read": true,
+    ".write": true,
+    ".indexOn": [
+      "refId",
+      "currentPlayer",
+      "blackPlayer",
+      "whitePlayer",
+      "blackPlayer/username",
+      "whitePlayer/username"
+    ],
+    "chess": {
+      ".indexOn": [
+        "refId",
+        "currentPlayer",
+        "blackPlayer",
+        "whitePlayer",
+        "blackPlayer/username",
+        "whitePlayer/username"
+      ]
+    },
+    "users": {
+      ".indexOn": [
+        "username"
+      ]
+    }
+  }
+}
